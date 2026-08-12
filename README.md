@@ -1,11 +1,6 @@
 # 👋 Hi, I'm Syed Nasr Jilani
 
 ### ☁️ Cloud Engineer | AWS | DevOps | Terraform
-
-<p align="center">
-  <img src="./assets/portfolio-banner.png" alt="Syed Nasr Jilani - Cloud Engineer" width="100%">
-</p>
-
 ---
 
 ## 🚀 About Me
